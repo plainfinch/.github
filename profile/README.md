@@ -16,7 +16,7 @@ There's no account to make and nothing to install. Your code and your progress s
 
 - **13 courses, 404 lessons:** HTML, CSS, JavaScript, SQL, Git, servers, security, testing, accessibility, speed, search, the command line and working with AI
 - **[50 practice puzzles](https://plainfinch.com/practice/)** with hints and answers
-- **[Error messages in plain English](https://plainfinch.com/errors/),** with the usual causes and how to fix them
+- **[53 error messages](https://plainfinch.com/errors/),** what sets each one off and how to fix it
 - **[Tools that run in your browser](https://plainfinch.com/tools/),** such as a contrast checker and a place to try SQL
 
 ## <img src="img/share.svg" width="26" alt=""> What We Share Here
